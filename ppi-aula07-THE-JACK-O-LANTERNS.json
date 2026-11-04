@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "1.0.0",
+  "worksheetVersion": "1.0.0",
+  "rubricVersion": "1.0.0",
+  "team": {
+    "name": "THE JACK O' LANTERNS",
+    "date": "2026-11-03",
+    "track": "permanencia",
+    "repository": "https://github.com/Gustavo72737373737/teaching-interdisciplinary-project.git",
+    "declaration": true
+  },
+  "members": [
+    {
+      "id": "m-e5c89bbb-1c17-4a56-8738-a32c450dda3a",
+      "name": "Gustavo Macedo ",
+      "role": "responsável pelo registro.",
+      "contribution": "Fiquei responsável pela consolidação técnica do arquivo JSON, gerenciamento do repositório no GitHub e anotação dos dados brutos obtidos no teste do cartão.",
+      "improvement": "Ajudei a reestruturar a pergunta de impacto acadêmico, transformando uma abordagem indutiva sobre notas baixas em um questionamento neutro sobre o rendimento escolar geral.",
+      "risk": "Percebi o risco jurídico de vazamento de dados socioeconômicos confidenciais e propus a eliminação completa de nomes e números de matrícula nos relatórios.",
+      "learning": "Preciso aprofundar conhecimentos práticos em técnicas de modelagem de requisitos funcionais que serão cobradas na Aula 08.",
+      "reviewed": true
+    },
+    {
+      "id": "m-9452691a-73aa-4cf9-9ec0-93cd838e2aa8",
+      "name": "Emily Rihane Lindoso",
+      "role": "Entrevistadora",
+      "contribution": "Atuei na condução direta da entrevista simulada, aplicando o roteiro de perguntas com foco nas categorias exigidas pela trilha de permanência.",
+      "improvement": "Desenvolvi a lógica de desvio para a Pergunta 2, criando alternativas de respostas úteis tanto para quem trabalha quanto para quem não possui emprego.",
+      "risk": "Notei que perguntas diretas sobre dificuldades financeiras poderiam causar constrangimento ético e defendi o direito de recusa imediata do participante.",
+      "learning": "Preciso aprender a mapear regras de negócio complexas a partir da documentação de análise de arquivos institucionais.",
+      "reviewed": true
+    },
+    {
+      "id": "m-c360d23b-112f-400d-8bc2-a48ec245805e",
+      "name": "Hellen Eduarda Rodrigues da Paixão",
+      "role": "pendente",
+      "contribution": "Atuei no cruzamento e na classificação das evidências da Missão 6, organizando os dados da ficha de matrícula como evidências registradas do projeto.",
+      "improvement": "Ajustei as perguntas do roteiro focadas na rede de apoio de pessoas, garantindo que o assunto se conectasse com a permanência do aluno.",
+      "risk": "Notei o risco de os alunos responderem com medo de punição e sugeri deixar claro que a pesquisa é anônima e puramente acadêmica.",
+      "learning": "Preciso estudar mais sobre a Lei Geral de Proteção de Dados (LGPD) aplicada ao gerenciamento de sistemas de informação escolares.",
+      "reviewed": true
+    },
+    {
+      "id": "m-9e56fa34-19a9-457d-a4e4-44efa95a472d",
+      "name": "Foto de Luís Felipe de Araújo Bezerra",
+      "role": "pendente",
+      "contribution": "Realizei a análise crítica do documento sintético de perfil socioeconômico, mapeando as ausências de informações e ambiguidades das tabelas fornecidas.",
+      "improvement": "Colaborei na estruturação das perguntas de validação do roteiro, associando as sugestões dos alunos com futuras melhorias na coordenação da escola.",
+      "risk": "Notei o risco de retrabalho caso os dados de frequência da secretaria fossem digitados incorretamente no sistema e propus validações em etapas.",
+      "learning": "Preciso estudar mais sobre técnicas de elicitação por meio de workshops e ferramentas de prototipação de softwares educacionais.",
+      "reviewed": true
+    },
+    {
+      "id": "m-9703e219-79dd-471a-bfe1-632eb7a17a8e",
+      "name": "HANNA BEATRIZ OLIVEIRA SANTOS",
+      "role": "pendente",
+      "contribution": "Fiquei encarregada do planejamento do protocolo de observação prática do fluxo de entrada no portão e da conferência das diretrizes de sigilo do gate ético.",
+      "improvement": "Ajustei as regras do campo de anotação factual da observação, garantindo a eliminação de juízos de valor subjetivos na descrição das rotinas da portaria.",
+      "risk": "Percebi que o uso inadequado de ferramentas externas de automação poderia expor dados internos e ajudei a redigir a restrição de compartilhamento com IAs.",
+      "learning": "Preciso compreender melhor as distinções técnicas entre requisitos funcionais e não funcionais para as próximas fases do projeto integrador.",
+      "reviewed": true
+    }
+  ],
+  "m1": {
+    "objective": "Quais são os principais riscos de evasão escolar associados aos diferentes perfis? ",
+    "need": "Isso se deve a muito fatores como o desperdício de vagas, maior   facilidade de ação  e continuidade de ciclos.",
+    "decision": "Com base nos perfis de risco identificados, nossa equipe poderá escolher entre propor à coordenação a criação de horários alternativos para monitorias de informática ou sugerir uma revisão nos critérios de distribuição de auxílios para os alunos que moram mais longe e dependem de transporte",
+    "source": "Setor de Assistência Estudantil ",
+    "assumption": "Pessoas que trabalham estão mais propensas  a evasar a escola, devido seu cansaço e pouco tempo dedicado aos estudos."
+  },
+  "m2": {
+    "techniques": [
+      {
+        "id": "t-5d7b39cd-67a8-4ef5-9b15-404cda4e6fd2",
+        "role": "principal",
+        "kind": "documental",
+        "source": "consultar os Relatórios Estatísticos de Frequência das escolas.",
+        "purpose": "Quais são os meses o que ocorrem mais faltas e quais meses, qual o perfil de alunos e o que pode ser interessante para nossos objetivos.",
+        "evidence": "Porcentagens , dados  relevantes e até talvez dinamicas de em suma importância  para análise.",
+        "limitation": "Mesmo com dados, provavelmente não poderemos saber a vida de cada aluno, apenas deduções, por isso que é preciso de todo o corpo docente",
+        "justification": "Os documentos são de suma importância para analisar dados, em contraste ,   a entrevista serveria para ver mais o emocional e também motivos, o limete dos documentos",
+        "responsible": "m-e5c89bbb-1c17-4a56-8738-a32c450dda3a"
+      },
+      {
+        "id": "t-ae1633f1-f7b4-4d83-a0ab-a93adf4647d6",
+        "role": "complementar",
+        "kind": "entrevista",
+        "source": "Diretores",
+        "purpose": "Como reagir mediante situações onde alunos afirmam terem motivos justificáveis para não receber faltas,entretanto não conseguem qualquer tipo de documento/prova para fazer tal justificativa. Exemplo;questões emocionais,onde normalmente não são acompanhadas de atestados que afirmam que o paciente está sentindo tal angustia ou sentimento.",
+        "evidence": "Indicação de contato com pais em qualquer situação extrema.",
+        "limitation": "Possíveis falhas no atendimento ou seguimento de necessidades.",
+        "justification": "A entrevista foge do campo puramente técnico e exato,abordando também questões que possivelmente passariam despercebidas.",
+        "responsible": "m-9452691a-73aa-4cf9-9ec0-93cd838e2aa8"
+      }
+    ]
+  },
+  "m3": {
+    "questions": [
+      {
+        "id": "q-8fe04cd5-4870-4de9-90dd-38163dfc62f8",
+        "category": "contexto",
+        "text": "Atualmente, você exerce alguma atividade de trabalho (formal ou informal) além de estudar ou dedica seu tempo apenas à escola?",
+        "purpose": "Pergunta  feita para separar os perfis dos alunos e identificar logo no início quem vive a realidade da dupla jornada"
+      },
+      {
+        "id": "q-584befa0-6f40-4a1b-a51c-74bc26d8def9",
+        "category": "processo",
+        "text": "Se você trabalha, como organiza seus horários com os da escola? Se você não trabalha, quais rotinas ou tarefas fora da escola ocupam a maior parte do seu dia?",
+        "purpose": "Para entender o impacto direto do trabalho na rotina de horários e na frequência diária do estudante."
+      },
+      {
+        "id": "q-430b9e06-0e09-4768-a61a-727ae71c491c",
+        "category": "problema",
+        "text": "Quais outros fatores importantes sobre a sua rotina de estudos e permanência na escola nós deixamos de abordar nesta entrevista?",
+        "purpose": "Para dar total liberdade ao entrevistado de relatar desabafos ou barreiras invisíveis sobre a sua rotina que nossa equipe não previu no roteiro."
+      },
+      {
+        "id": "q-f219e802-37e7-4a84-8861-5080e638439f",
+        "category": "pessoas",
+        "text": "Quem na sua casa, no trabalho ou na escola mais te apoia e incentiva a continuar estudando todos os dias?",
+        "purpose": "Para descobrir e analisar melhor a relação com a família como isso pode afetar."
+      },
+      {
+        "id": "q-6315ba53-98c4-4008-905a-3ec890bd9424",
+        "category": "resultado",
+        "text": "De que maneira as suas dificuldades diárias (como cansaço ou falta de tempo) afetam as suas notas e a entrega das atividades escolares?",
+        "purpose": "Para analisar o impacto visível que os problemas de rotina causam no rendimento acadêmico direto do aluno."
+      },
+      {
+        "id": "q-0cf192d8-f029-4abf-a53c-0acc6f4d5960",
+        "category": "validacao",
+        "text": "O que você acha que a coordenação ou os professores poderiam fazer para ajudar os alunos a superarem essas dificuldades e não abandonarem o curso?",
+        "purpose": "Para coletar propostas e sugestões práticas dos próprios estudantes, garantindo que as futuras ações da escola façam sentido para eles."
+      },
+      {
+        "id": "q-3f421d82-8c9e-4bb8-90ba-591613b332a3",
+        "category": "fechamento",
+        "text": "Há algo importante que não perguntamos?",
+        "purpose": "Permitir que o entrevistado traga informações adicionais."
+      }
+    ],
+    "observation": {
+      "activity": "A entrada dos estudantes após o fechamento do portão principal.",
+      "boundaries": "Começa no momento em que o aluno toca o interfone ou solicita a entrada no portão fechado; termina quando ele recebe a autorização impressa e entra na sala de aula.",
+      "people": "Participam o inspetor de alunos/porteiro, o estudante que chegou após o horário e o assistente de turno ou coordenador.",
+      "tools": "O relógio , a folha de ocorrências diárias de atraso, uma caneta esferográfica e o crachá ou documento de identificação do aluno.",
+      "transfers": "O inspetor anota o nome e o horário do aluno em uma prancheta de papel. No final do dia, essa folha de papel é entregue fisicamente na mesa da coordenação escolar.",
+      "delays": "Surgem esperas longas no portão se o inspetor estiver rondando os blocos da escola, e erros se o horário anotado no papel for diferente do horário real do relógio do aluno.",
+      "practice": "O previsto é que o aluno que trabalha possa entrar direto mostrando sua declaração de emprego. Na prática, se o inspetor for substituto ou não conhecer o aluno, ele barra a entrada até ir confirmar a regra na coordenação.",
+      "record": "Anotaremos registrando dados exatos: 'O portão fechou às 19h00; três estudantes chegaram às 19h15; o inspetor levou 8 minutos para abrir a porta'. Evitaremos termos como 'o inspetor foi rígido' ou 'os alunos foram irresponsáveis'."
+    },
+    "document": {
+      "name": "Ficha Cadastral de Matrícula e Questionário de Perfil Socioeconômico do Estudante.",
+      "author": "O Setor de Registro Escolar e a Secretaria Acadêmica da instituição.",
+      "version": "Versão fictícia de treino número 1.0, sem indicação de data de fechamento no sistema.",
+      "purpose": "Para registrar o ingresso do aluno na escola e coletar dados sobre sua moradia, renda familiar e ocupação profissional.",
+      "terms": "O campo 'Vínculo Empregatício' (que precisa definir se inclui trabalho informal/bicos) e a opção 'Zona de Residência' (para detalhar o que é considerado zona rural afastada).",
+      "rules": "O documento exige que o aluno informe obrigatoriamente se possui alguma renda própria e declare o endereço completo com a distância estimada até a escola.",
+      "gaps": "O questionário é incompleto porque apenas pergunta se o aluno trabalha (Sim ou Não), mas não deixa espaço para ele informar a carga horária do emprego ou o horário em que sai do trabalho.",
+      "restrictions": "O acesso é restrito e confidencial, restrito aos servidores autorizados da secretaria e da assistência estudantil, devido às regras de proteção de dados pessoais.",
+      "unanswered": "O documento não resolve se o cansaço acumulado na rotina de trabalho está fazendo o aluno faltar às aulas, sendo necessário aplicar a entrevista para descobrir."
+    },
+    "ai": {
+      "used": "",
+      "tool": "",
+      "purpose": "",
+      "prompt": "",
+      "summary": "",
+      "decision": "",
+      "validator": ""
+    }
+  },
+  "m4": {
+    "authorization": {
+      "answer": "pending",
+      "decision": "Como é algo simulado, não possui permissão"
+    },
+    "explained": {
+      "answer": "yes",
+      "decision": "Visto que requer um aviso prévio e juíz da proposta, baseado nisso , deixaríamos claro que as respostas servem apenas para fins de estudo acadêmico sobre permanência escolar"
+    },
+    "refusal": {
+      "answer": "yes",
+      "decision": "Avisaríamos expressamente antes de iniciar que o aluno não é obrigado a responder. Caso se sinta desconfortável com perguntas sobre cansaço ou emprego, ele pode pular a questão ou encerrar a conversa no ato, sem qualquer prejuízo na escola."
+    },
+    "recording": {
+      "answer": "no",
+      "decision": "Tudo poderia ser anotado ou guardado na mente, ou em caso necessidade, total anonimidade"
+    },
+    "personal": {
+      "answer": "no",
+      "decision": "Para proteger a identidade de quem relata dificuldades, proibiremos o registro de nomes, números de matrícula escolares, contatos telefônicos ou o nome exato da empresa ou local onde o estudante trabalha."
+    },
+    "substitution": {
+      "answer": "yes",
+      "decision": "Substituiremos dados reais por identificadores genéricos e padronizados. No relatório final do grupo, utilizaremos nomenclaturas fictícias como \"Perfil A: Aluno Trabalhador\" e \"Perfil B: Aluno Não Trabalhador\" para ilustrar os padrões encontrados."
+    },
+    "ai": {
+      "answer": "no",
+      "decision": "O compartilhamento de dados com a IA não se faz necessário em nennhuma situação,entretanto se por algum motivo muito específico isso se fizer \"necessário\" é recomendado o uso de dados fictícios,afinal a IA não vai falar se são verdadeiros ou mentirosos,pois a mesma não tem acesso aos dados do indvíduo"
+    },
+    "access": "Apenas os indivíduos com acesso a chave privativa/individual",
+    "validator": "Apenas o responsável pelo registro dos dados,afinal ele estaria tendo acesso a tudo que foi registrado",
+    "citation": "Por meio de abreviações que usariam apenas a primeira letra de cada nome",
+    "publication": "Endereço,laudos médicos,nome,cpf,matrícula e foto ",
+    "risks": "Exposição de questões pessoais,oque poderia resultar em constragimentos ou intimidações",
+    "mitigation": "Acesso restristo aos dados e etapa de confirmação de identidade dividida em duas etapas"
+  },
+  "m5": {
+    "type": "synthetic",
+    "participants": [
+      "m-e5c89bbb-1c17-4a56-8738-a32c450dda3a",
+      "m-9452691a-73aa-4cf9-9ec0-93cd838e2aa8"
+    ],
+    "scenario": "Analisamos o cartão sintético contendo duas tabelas de treino conflitantes: uma registrando o quantitativo absoluto de estudantes e outra contabilizando o volume semestral de atendimentos realizados na secretaria, ambas com períodos desalinhados e colunas sem definição.",
+    "roles": "Gustavo Macedo atuou como leitor dos dados do cartão e anotador técnico dos problemas de consistência; Emily Rihane Lindoso realizou o papel de entrevistadora simulada aplicando o roteiro de perguntas.",
+    "worked": "A Pergunta 1 ('Atualmente, você exerce alguma atividade de trabalho...'), pois permitiu identificar de imediato se o perfil do estudante fictício exigia conciliação de horários antes de avaliar os dados brutos de atendimento das planilhas.",
+    "confusing": "A pergunta sobre o cruzamento das duas tabelas ficou confusa, pois o entrevistado não conseguia distinguir se a planilha computava o número de alunos individuais ou a quantidade de vezes que a secretaria abriu a porta.",
+    "leading": "Não houve perguntas indutivas na simulação, pois todas as questões estruturadas pelo grupo iniciaram com pronomes neutros e abertos (como 'Como' e 'Quais'), evitando respostas binárias de sim ou não.",
+    "sensitive": "Sim. Os históricos fictícios que indicavam justificativas por problemas graves de saúde ou vulnerabilidade financeira extrema dos estudantes seriam classificados como informações sensíveis sujeitas a sigilo.",
+    "contradiction": "Sim. O total acumulado de atendimentos na segunda tabela não batia com a quantidade de alunos matriculados na primeira planilha, além de os meses coletados estarem em períodos de tempo diferentes.",
+    "difficulty": "O maior desafio foi gerenciar o tempo da entrevista e tentar extrair conclusões lógicas comparando duas métricas totalmente distintas que mediam coisas diferentes (pessoas versus atendimentos).",
+    "change": "Ajustamos a Pergunta 2 do roteiro para abranger tanto as restrições logísticas de quem trabalha quanto as atividades extracurriculares de quem não possui emprego.",
+    "reason": "Fizemos essa alteração para corrigir uma falha de fluxo descoberta no teste, onde os estudantes que declaravam não trabalhar ficavam sem uma pergunta aplicável à sua rotina fora da escola.",
+    "before": "Como você consegue organizar os horários de saída do emprego com o horário de chegada na escola para não perder as primeiras aulas?",
+    "after": "Se você trabalha, como organiza seus horários com os da escola? Se você não trabalha, quais rotinas ou tarefas fora da escola ocupam a maior parte do seu dia?",
+    "summary": ""
+  },
+  "m6": {
+    "records": [
+      {
+        "id": "e-0f8e0ea8-3046-494e-abe0-09b25d5b2612",
+        "raw": "O questionário socioeconômico de matrícula mostra oficialmente que muitos alunos que faltam possuem um emprego ativo.",
+        "source": "Da Análise Documental da Ficha de Matrícula e Perfil do Estudante.",
+        "justification": "Porque vem de um documento oficial e obrigatório da secretaria da escola.",
+        "validator": "O assistente de administração escolar ou o chefe da secretaria.",
+        "relation": "Prova com números que o trabalho está diretamente ligado ao risco de o aluno faltar às aulas.",
+        "restriction": "O nome completo do aluno, o CPF e a renda da família dele.",
+        "classification": "achado",
+        "confidence": "media"
+      },
+      {
+        "id": "e-5952b166-ce50-47b8-9234-c16bb9915dfb",
+        "raw": "O depoimento de um aluno dizendo que o cansaço do trabalho faz ele ter vontade de desistir da escola.",
+        "source": "Da entrevista realizada com o perfil de aluno trabalhador.",
+        "justification": "Porque é um relato individual isolado, gerando a necessidade pendente de investigar se a turma inteira sofre com o mesmo problema.",
+        "validator": "A equipe de entrevistadores do grupo e o próprio aluno participante.",
+        "relation": "Aponta uma linha de investigação pendente sobre o impacto da carga horária de trabalho na saúde mental dos estudantes.",
+        "restriction": "A identidade, a voz do aluno e o nome da empresa onde ele trabalha.",
+        "classification": "pendencia",
+        "confidence": "media"
+      },
+      {
+        "id": "e-4ed3dcab-ee54-4901-9f1d-eacaf77834b7",
+        "raw": "Vimos no portão que o ônibus da prefeitura chega atrasado após o horário de início das aulas.",
+        "source": "Da observação direta feita pela equipe na portaria principal da escola.",
+        "justification": "Porque foi um fato cronometrado ao vivo pelo grupo, mas que ainda funciona como uma hipótese explicativa que precisa ser confirmada com os relatórios de tráfego intermunicipal.",
+        "validator": "O inspetor de alunos ou o porteiro responsável pelo portão.",
+        "relation": "Funciona como uma hipótese não confirmada de que os atrasos geográficos sistemáticos geram faltas crônicas e risco de evasão.",
+        "restriction": "Fotos dos rostos dos alunos ou gravações de vídeo da portaria.",
+        "classification": "hipotese",
+        "confidence": "alta"
+      }
+    ],
+    "limitation": "Como limitação, o sistema apresenta apenas 3 blocos para registrar 4 categorias obrigatórias. Registramos aqui o nosso Achado completo sustentado por fonte identificada: Identificamos na observação direta da portaria que os ônibus de rotas distantes chegam com atraso frequente após as 19h. A fonte é o protocolo de observação e o nível de confiança é alto.",
+    "needs": "Mapeamos que a escola necessita de um sistema de alerta de faltas automatizado e de flexibilidade nos prazos de trabalhos para quem trabalha."
+  },
+  "exportedAt": "2026-11-04T00:41:16.804Z",
+  "score": {
+    "xp": 100,
+    "grade": 10
+  }
+}
